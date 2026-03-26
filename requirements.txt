@@ -1,0 +1,4 @@
+pyarrow
+numpy
+opencv-python-headless
+matplotlib
